@@ -11,7 +11,6 @@
       --fg: #f6efe6;
       --muted: #c9b8a4;
       --accent: #c45c26;
-      --glow: #e8b84a;
     }
     * { box-sizing: border-box; }
     html, body {
@@ -22,21 +21,16 @@
         radial-gradient(900px 500px at 100% 20%, #4a2818 0%, transparent 50%),
         linear-gradient(180deg, var(--bg1), var(--bg0));
       color: var(--fg);
-      font-family: "Segoe UI", "Helvetica Neue", sans-serif;
-    }
-    main {
-      max-width: 720px;
-      margin: 0 auto;
-      padding: 28px 18px 48px;
-    }
-    h1 {
       font-family: Georgia, "Times New Roman", serif;
+    }
+    main { max-width: 720px; margin: 0 auto; padding: 28px 18px 48px; }
+    h1 {
       font-weight: 600;
       font-size: clamp(1.8rem, 6vw, 2.6rem);
-      letter-spacing: 0.02em;
       margin: 0 0 8px;
     }
     p {
+      font-family: "Segoe UI", "Helvetica Neue", sans-serif;
       color: var(--muted);
       margin: 0 0 22px;
       line-height: 1.45;
@@ -57,32 +51,26 @@
       background: #000;
       object-fit: contain;
     }
-    .actions {
-      display: grid;
-      gap: 12px;
-      margin-top: 20px;
-    }
+    .actions { display: grid; gap: 12px; margin-top: 20px; }
     a.btn {
       display: block;
       text-align: center;
       text-decoration: none;
       color: var(--fg);
+      font-family: "Segoe UI", "Helvetica Neue", sans-serif;
       background: linear-gradient(180deg, #d56a2f, var(--accent));
       padding: 14px 16px;
       border-radius: 12px;
       font-weight: 650;
-      letter-spacing: 0.01em;
-      box-shadow: 0 8px 24px rgba(196,92,38,0.35);
     }
     a.btn.secondary {
       background: transparent;
       border: 1px solid rgba(246,239,230,0.28);
-      box-shadow: none;
-      color: var(--fg);
     }
     .hint {
       margin-top: 16px;
       font-size: 0.92rem;
+      font-family: "Segoe UI", "Helvetica Neue", sans-serif;
       color: var(--muted);
     }
   </style>
@@ -90,22 +78,14 @@
 <body>
   <main>
     <h1>Elves Fly Out</h1>
-    <p>Tap play, then save the video or GIF to your camera roll.</p>
+    <p>Tap play, then save to your camera roll.</p>
     <div class="stage">
-      <video
-        src="elves-fly-out.mp4"
-        controls
-        playsinline
-        webkit-playsinline
-        preload="metadata"
-        poster=""
-      ></video>
+      <video src="elves-fly-out.mp4" controls playsinline webkit-playsinline preload="metadata"></video>
     </div>
     <div class="actions">
       <a class="btn" href="elves-fly-out.mp4" download="elves-fly-out.mp4">Download video (MP4)</a>
-      <a class="btn secondary" href="elves-fly-out.gif" download="elves-fly-out.gif">Download GIF</a>
     </div>
-    <p class="hint">On iPhone: play the video, then use Share → Save Video. For the GIF, open the download and tap Share → Save Image.</p>
+    <p class="hint">On iPhone: play → Share → Save Video.</p>
   </main>
 </body>
 </html>
